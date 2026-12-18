@@ -11,7 +11,7 @@
 
 ## 构建
 
-本仓库为单应用 Android Spatial 工程，包名为 `com.yidianmofa.starpool.underwater`。使用 JDK 17、Android SDK 35、Gradle 8.13、AGP 8.13.2 和 PICO Spatial SDK 6.3.4。目标架构为 arm64-v8a。
+本仓库为单应用 Android Spatial 工程，应用包名为 `com.yidianmofa.starpool.sleep`。使用 JDK 17、Android SDK 35、Gradle 8.13、AGP 8.13.2 和 PICO Spatial SDK 6.3.4。目标架构为 arm64-v8a。
 
 配置 Android SDK 后，从根目录执行以下命令。
 

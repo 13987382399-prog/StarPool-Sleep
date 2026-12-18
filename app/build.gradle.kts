@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.yidianmofa.starpool.underwater"
+        applicationId = "com.yidianmofa.starpool.sleep"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
