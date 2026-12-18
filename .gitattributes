@@ -1,0 +1,10 @@
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.glb binary
+*.jar binary
+*.bundle binary
+*.ogg binary
+*.wav binary
+*.png binary
+*.ttf binary
